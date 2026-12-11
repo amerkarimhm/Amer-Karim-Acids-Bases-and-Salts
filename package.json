@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-acids-bases-and-salts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Acids, bases and salts by Amer Karim: the salt an acid and a base make, its formula from the ions, and which preparation method the salt needs",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
